@@ -5,3 +5,4 @@
 	J .press_new_wpn
 	NOP
 .close
+	
